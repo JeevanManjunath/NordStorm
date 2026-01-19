@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.bg-container {
+    background-image: linear-gradient(rgba(0, 0, 0.20), rgba(0, 0, 0, 0.20)), url('https://images.pexels.com/photos/972887/pexels-photo-972887.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.main-head {
+    font-size: 55px;
+    color: white;
+    font-family: Bree Serif;
+
+}
+
+.main-para {
+    color: white;
+    font-family: "Bree Serif";
+    font-size: 25px;
+}
+
+.button {
+    background-color: transparent;
+    color: white;
+    border-radius: 8px;
+    border-width: 1px;
+    margin: 5px;
+    border-color: white;
+    border-style: solid;
+    width: 50px;
+    height: 100px;
+    font-size: 20px;
+    padding: 5px;
+
+}
+
+.logo {
+    height: 40px;
+    width: 50px;
+}
+
+#navbar {
+    color: black;
+}
+
+.why-head {
+    padding-left: 10px;
+    padding-top: 10px;
+    font-family: "bree-serif";
+    font-weight: bold;
+
+}
+
+.why-section {
+    background-color: #ecf0f1;
+    border-radius: 20px;
+}
+
+.why-para {
+    padding-left: 20px;
+
+    font-weight: bold;
+
+    font-style: italic;
+}
+
+.why-card {
+    text-align: center;
+    background-color: white;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #e5eaf4;
+    border-radius: 16px;
+
+}
+
+.img-wcu {
+    height: 20vh;
+    width: 45%;
+}
+
+.why-card-head {
+    font-weight: bold;
+}
+
+.why-card-para {
+    font-size: 20px;
+}
+
+.explore-head {
+    padding-left: 10px;
+    padding-top: 10px;
+    font-family: "bree-serif";
+    font-weight: bold;
+
+}
+
+.card-explore {
+    border-radius: 16px;
+    text-align: center;
+
+}
+
+.exp-img {
+    width: 90%;
+    border-radius: 20px;
+    padding: 10px;
+
+}
+
+
+
+.exp-head {
+    font-size: 30px;
+}
+
+.color {
+    color: #d0b200;
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.about {
+    background-color: #ecf0f1;
+    border-radius: 16px;
+
+}
+
+.about-img {
+    border-radius: 16px;
+    width: 90%;
+    height: 90%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.about-heading {
+    font-weight: bold;
+}
+
+.about-para {
+    font-size: 24px;
+}
+
+.custom-button {
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.payment-sec {
+    background-color: white;
+}
+
+.payment-head {
+    font-weight: bold;
+    padding-left: 5px;
+}
+
+.payment-para {
+    font-size: 24px;
+}
+
+.payment-card-img {
+    height: 50px;
+    padding: 10px;
+}
+
+.head-follow {
+    font-weight: bold;
+    padding-left: 5px;
+    font-size: 40px;
+
+}
+
+.follow-us {
+    background-color: #ecf0f1;
+    border-radius: 16px;
+    width: 100%;
+}
+
+.follow-icon {
+    font-size: 50px;
+}
+
+.card-coro {
+    height: 30%;
+    width: 90%;
+
+}
